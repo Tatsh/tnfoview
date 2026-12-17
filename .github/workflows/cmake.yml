@@ -34,7 +34,7 @@ jobs:
           count=0
           while IFS= read -r -d '' file; do
             if file -b "${file}" | grep -q '^Mach-O'; then
-              lipo -verify_arch arm64 x86_64 "${file}"
+              lipo "${file}" -verify_arch arm64 x86_64
               count=$((count + 1))
             fi
           done < <(find build/prefix -name '*.app' -prune -exec find {} -type f -print0 \;)

@@ -2,6 +2,7 @@ aclocal
 appdir
 appimage
 appl
+archs
 autobuild
 autoinstall
 automoc

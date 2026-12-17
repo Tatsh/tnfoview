@@ -19,6 +19,8 @@ jobs:
       # The official Qt build is universal; the Homebrew one is not.
       - name: Install Qt
         uses: jurplel/install-qt-action@b344308e4483fc892e0d27b3cd1b173ebdd95f06
+        with:
+          version: '6.11.*'
       - env:
           BUILD_TYPE: ${{ matrix.build-type }}
         run: |

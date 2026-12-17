@@ -59,12 +59,14 @@ iwyu
 jinja
 jsonnet
 jsonschema
+jurplel
 launchable
 ldflags
 libera
 libqwayland
 libsonnet
 linuxdeploy
+lipo
 mainpage
 mapfile
 mdfile
